@@ -1,0 +1,58 @@
+
+.background-register {
+    min-height: 100vh;
+    position: relative;
+    padding-top: 80px;
+    color: black;
+    text-shadow: 1px 1px 0px grey;
+}
+.background-register::before {
+    content: '';
+    background-image: url("/images/dolomites.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.65;
+}
+.background-register h1 {
+    text-align: center;
+    position: relative;
+}
+
+
+.background-login{
+padding-top: 20px;
+ }
+hr{
+    width: 102%;
+    text-align: left;
+    margin-left: 0;
+}
+.signup-login-btns{
+    background-color: #ffffff;  
+    border-radius: 20px;        
+    padding: 20px 40px;              
+    
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    
+    
+    width: 40%;                 
+    max-width: 500px;  
+       
+    
+    
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+    
+}
+
+

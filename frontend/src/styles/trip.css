@@ -1,0 +1,86 @@
+.trip-container {
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: #fff;
+
+}
+
+
+.trip-photo {
+    width: 20%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+
+}
+
+.trip-destination {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.trip-description {
+
+    width: 50%;
+    user-select: text;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 16px;
+
+
+    resize: vertical;
+}
+
+
+.author-profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+    object-fit: cover;
+    border: 1px solid #dbdbdb;
+}
+
+.edit-trip-section{
+    display: flex;
+    gap: 7px;
+    margin-top: 20px
+}
+
+.set-favorite-btn, 
+.delete-btn{
+    padding: 7px 14px !important;
+
+    background-color: #007BFF;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+    width: 100%;
+}
+
+.set-favorite-btn.btn-lg:hover {
+    color: #ffffff;
+    background-color: green;
+    transition: all 0.15s ease;
+
+}
+
+
+
+.delete-btn.btn-lg:hover {
+    color: #ffffff;
+    background-color: #ff0000;
+    transition: all 0.15s ease;
+
+}

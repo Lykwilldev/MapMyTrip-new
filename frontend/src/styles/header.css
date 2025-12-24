@@ -1,0 +1,85 @@
+ body {
+     font-family: 'Inter', sans-serif;
+     margin: 0;
+
+ }
+
+ .header-items {
+     display: flex;
+     justify-content: flex-end;
+     gap: 2rem;
+     align-items: center;
+     width: 100%;
+ }
+
+ 
+ .header { /*Was #navbar*/
+     position: sticky;
+     top: 0;
+     z-index: 10;
+
+
+
+ }
+
+ .navbar {
+     padding: 0 !important;
+     background-color: #007BFF;
+
+
+ }
+
+ .navbar-nav li {
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 3px 7px;
+     font-size: 15px;
+
+
+
+ }
+
+ .navbar-nav li a {
+     color: white !important;
+     font-weight: 300px;
+     float: right;
+     text-align: left;
+ }
+
+ .navbar-brand {
+     font-size: 24px;
+     font-weight: bold;
+     padding: 25px;
+ }
+
+
+
+ .sign-up {
+
+     font-size: 15px;
+     padding: 3px 7px;
+     border-radius: 15px;
+     
+ }
+
+ .sign-up.btn-lg {
+     padding: 7px 14px !important;
+     background-color: #28A745;
+ }
+
+
+ /*.fa-bars {
+     color: #fff;
+     font-size: 30px !important;
+     does not work
+
+ }
+
+ .navbar-toggler {
+     outline: none !important;
+     color : black !important;
+     background-color: transparent !important;
+      does not work
+ }*/

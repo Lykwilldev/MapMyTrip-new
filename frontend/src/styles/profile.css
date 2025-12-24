@@ -1,0 +1,220 @@
+    body {
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        
+
+    }
+    .react-page{
+        min-height: 100vh;
+    }
+
+    /*--Header--*/
+    #nav-bar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+
+    }
+
+    .navbar {
+        padding: 0 !important;
+        background-color: #007BFF;
+
+
+    }
+
+    .navbar-nav li {
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 3px 7px;
+        font-size: 15px;
+
+
+
+    }
+
+    .navbar-nav li a {
+        color: white !important;
+        font-weight: 300px;
+        float: right;
+        text-align: left;
+    }
+
+    .navbar-brand {
+        font-size: 24px;
+        font-weight: bold;
+        padding: 25px;
+    }
+
+
+
+    .sign-up {
+
+        font-size: 15px;
+        padding: 3px 7px;
+        border-radius: 15px;
+        /*remove outline*/
+    }
+
+    .sign-up.btn-lg {
+        padding: 7px 14px !important;
+        background-color: #28A745;
+    }
+
+    
+    .fa-bars {
+        color: #fff;
+        font-size: 30px !important;
+        /*does not work*/
+
+    }
+
+    .navbar-toggler {
+        outline: none !important;
+        /* does not work*/
+    }
+
+    /*Banner Section*/
+
+    .profile-banner {
+        background-color: #007BFF;
+        color: white;
+        padding: 4rem 2rem;
+        text-align: start;
+    }
+
+    .profile-picture {
+        width: 200px;
+        height: 200px;
+        border-radius: 100px;
+        object-fit: cover;
+    }
+
+    .location {
+        width: 20px;
+        height: 20px;
+        border-radius: 100px;
+        object-fit: cover;
+    }
+
+    .img-border {
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        transition: transform 0.2s ease-in-out;
+
+    }
+
+
+
+    .user-name h1 {
+        font-size: 40px;
+        font-weight: 600;
+        margin-top: 10px;
+
+
+
+    }
+
+    .edit-profile.btn-lg {
+        padding: 7px 14px !important;
+
+        background-color: white;
+        color: #007BFF;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .edit-profile.btn-lg:hover {
+        color: #fff;
+        background-color: #007BFF;
+        transition: all 0.15s ease;
+
+    }
+
+    /*--Description--*/
+
+    #description p {
+        font-size: 18px;
+        font-weight: 500;
+        padding: -5px;
+        margin-top: 30px;
+
+    }
+
+    h4 {
+        font-size: 25px;
+        font-weight: 600;
+        padding: -5px;
+        margin-top: 30px;
+    }
+
+    .about-me-col {
+        padding-bottom: 30px;
+    }
+
+    .memory {
+        padding-left: 200px;
+    }
+
+    .memory img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    /*--Map*/
+    .see-my-map {
+        padding: 10px 10px !important;
+
+        background-color: #007BFF;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        transition: background-color 0s ease, color 0s ease, transform 0s ease-in-out;
+    }
+
+    .see-my-map:hover {
+        color: #007BFF;
+        background-color: white;
+
+    }
+
+    .my-map {
+        padding: 5px 5px;
+
+    }
+
+    .map-col {
+        padding-bottom: 500px;
+    }
+
+
+    /*--Footer Section--*/
+
+    #footer {
+        text-align: center;
+        background-color: black;
+    }
+
+    #footer a {
+        color: white;
+        display: block;
+        margin: 10px 0;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .copyright {
+        color: #fff;
+    }

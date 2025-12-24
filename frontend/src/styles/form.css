@@ -1,0 +1,35 @@
+ .form-container {
+   width: 75%;
+   padding: 30px;
+
+ }
+
+
+
+
+
+ .form-field {
+   padding-bottom: 10px;
+
+ }
+
+ .submit-btn {
+
+   font-size: 18px;
+   padding: 8px 15px;
+   border-radius: 15px;
+   /*remove outline*/
+ }
+
+ .submit-btn.btn-lg {
+   padding: 7px 14px !important;
+   background-color: #007BFF;
+ }
+
+ textarea {
+   width: 300px;
+   height: 150px;
+ }
+ small{
+  padding-top: 6px;
+ }

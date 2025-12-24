@@ -1,0 +1,117 @@
+/*Banner Section*/
+
+#banner {
+    background: linear-gradient(to right, #007BFF, #28A745);
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+.home-page-react{
+        min-height: 100vh;
+    }
+
+.promo-title h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 10px;
+    padding: 10px;
+
+}
+
+.start-mapping.btn-lg {
+    padding: 7px 14px !important;
+
+    background-color: white;
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.start-mapping.btn-lg:hover {
+    color: #fff;
+    background-color: #007BFF;
+    transition: all 0.15s ease;
+
+}
+
+
+/*Features Section*/
+
+#features {
+    padding: 80px 0;
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem 2rem;
+    background-color: #fff;
+
+
+
+}
+
+.features-col {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.features-col h4 {
+    font-size: 20px;
+    font-weight: 600;
+    padding: -5px;
+    margin-top: 30px;
+}
+
+/*---Community Section--*/
+
+#community {
+    padding: 3rem 3.5rem;
+    background-color: #e9f7ef;
+
+}
+
+#community img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+#community h4 {
+    font-size: 30px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.testimonies {
+    padding: 5px;
+    padding-bottom: -5px;
+    padding-top: -5px;
+    text-align: center;
+    font-size: 18px;
+    margin: 0;
+    
+
+}
+
+.test-col {
+    padding: 2rem 1rem;
+    text-align: center;
+    
+}
+
+.p3{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.img-border {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+    
+
+}
