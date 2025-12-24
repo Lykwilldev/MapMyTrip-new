@@ -150,7 +150,7 @@ function EditForm() {
                         <label htmlFor='form-container'>Your Location</label>
                         <br />
                         <Autocomplete
-                            apiKey="AIzaSyD0geSBQPhMYwNaHm1TCK-_UzFJP45ZAfI"
+                            apiKey=""
                             className="form-input"
                             language="en"
                             placeholder=""

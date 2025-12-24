@@ -145,7 +145,7 @@ function SignUpForm() {
                     <label htmlFor='form-container'>Where are you from?</label>
                     <br />
                     <Autocomplete
-                        apiKey="AIzaSyD0geSBQPhMYwNaHm1TCK-_UzFJP45ZAfI"
+                        apiKey=""
                         className="form-input"
                         language="en"
                         placeholder=""

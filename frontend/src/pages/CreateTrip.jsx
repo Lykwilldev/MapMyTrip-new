@@ -112,7 +112,7 @@ function CreateTrip() {
                         <label htmlFor="destination">Destination:</label>
                         <br />
                         <Autocomplete
-                            apiKey="AIzaSyD0geSBQPhMYwNaHm1TCK-_UzFJP45ZAfI"
+                            apiKey=""
                             className="form-input"
                             language="en"
                             options={{ types: ['(cities)'] }}
