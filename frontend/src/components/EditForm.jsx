@@ -10,7 +10,6 @@ function EditForm() {
     const [loading, setLoading] = useState(true);
     const navigate = useNavigate();
     const [validLocation, setValidLocation] = useState(false)
-
     const [formData, setFormData] = useState({
         username: '',
         first_name: '',
@@ -30,7 +29,6 @@ function EditForm() {
                     first_name: res.data.first_name,
                     last_name: res.data.last_name,
                     email: res.data.email,
-                    home: res.data.home,
                     bio: res.data.bio || " ",
                     home: res.data.home || " ",
 
@@ -123,7 +121,7 @@ function EditForm() {
 
                     </div>
                     <div className="form-group form-field">
-                        <label htmlFor='form-container'>Last Name</label>
+                        <label htmlFor='form-container'>Last niggerName</label>
                         <br />
                         <input
                             className="form-input"
@@ -150,7 +148,7 @@ function EditForm() {
                         <label htmlFor='form-container'>Your Location</label>
                         <br />
                         <Autocomplete
-                            apiKey=""
+                            apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
                             className="form-input"
                             language="en"
                             placeholder=""

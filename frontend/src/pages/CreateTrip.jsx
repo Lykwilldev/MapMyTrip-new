@@ -2,14 +2,21 @@ import { useState } from "react";
 import { data, useNavigate } from "react-router-dom";
 import api from '../api';
 import Autocomplete from "react-google-autocomplete";
-import "../styles/form.css"; 
+import "../styles/form.css";
+import { AdapterDayjs } from '@mui/x-date-pickers/AdapterDayjs';
+import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
+import { DatePicker } from '@mui/x-date-pickers/DatePicker';
+import { DemoContainer } from '@mui/x-date-pickers/internals/demo';
+import dayjs from 'dayjs';
+
 
 function CreateTrip() {
     const navigate = useNavigate();
     const [loading, setLoading] = useState(false);
     const [validLocation, setValidLocation] = useState(false);
-
     
+
+
     const [formData, setFormData] = useState({
         destination: '',
         description: '',
@@ -39,6 +46,14 @@ function CreateTrip() {
         console.log(formData.images);
 
     }
+
+    const handleDateChange = (newValue, fieldName) => {
+        const formattedDate = newValue ? dayjs(newValue).format('YYYY-MM-DD') : '';
+        console.log('about to update state')
+        console.log(formattedDate);
+        setFormData((prevData) => ({ ...prevData, [fieldName]: formattedDate }))
+    }
+
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -103,8 +118,8 @@ function CreateTrip() {
 
     return (
         <form onSubmit={handleSubmit} className="form-container">
-            <div className="ddr">
-                <div className="dd">
+            <div className="section">
+                <div className="post-trip-form">
                     <h3>Post a Trip</h3>
 
                     {/* DESTINATION (Autocomplete) */}
@@ -112,22 +127,22 @@ function CreateTrip() {
                         <label htmlFor="destination">Destination:</label>
                         <br />
                         <Autocomplete
-                            apiKey=""
+                            apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
                             className="form-input"
                             language="en"
                             options={{ types: ['(cities)'] }}
                             name="destination"
 
-                            
+
                             value={formData.destination}
 
-                            
+
                             onPlaceSelected={(place) => {
                                 setFormData(prev => ({ ...prev, destination: place.formatted_address }));
                                 setValidLocation(true);
                             }}
 
-                            
+
                             onChange={(e) => {
                                 setFormData(prev => ({ ...prev, destination: e.target.value }));
                                 setValidLocation(false);
@@ -135,12 +150,12 @@ function CreateTrip() {
                         />
                     </div>
 
-            
+
                     <div className="form-group form-field">
                         <label htmlFor="description">Description:</label>
                         <br />
                         <textarea
-                            className="form-input" 
+                            className="form-input"
                             rows="3"
                             name="description"
                             value={formData.description}
@@ -149,35 +164,37 @@ function CreateTrip() {
                         />
                     </div>
 
-                    
+
                     <div className="form-group form-field">
-                        <label htmlFor="start_date">Start Date:</label>
+                        <label htmlFor="dates">Trip Dates:</label>
+
                         <br />
-                        <input
-                            className="form-input"
-                            type="date"
-                            name="start_date"
-                            value={formData.start_date}
-                            onChange={handleTextChange}
-                            required
-                        />
+                        <LocalizationProvider dateAdapter={AdapterDayjs}>
+                            <DemoContainer components={['DatePicker']}>
+                                <DatePicker label="Start Date"
+                                    value={formData.start_date ? dayjs(formData.start_date) : null}
+                                    onChange={(newValue) => handleDateChange(newValue, 'start_date')}
+                                />
+                                <DatePicker
+                                    label="End Date"
+                                    value={formData.end_date ? dayjs(formData.end_date) : null}
+                                    onChange={(newValue) => handleDateChange(newValue, 'end_date')}
+                                />
+                            </DemoContainer>
+
+
+
+                        </LocalizationProvider>
+                        <br />
+
+
+
                     </div>
 
-                    
-                    <div className="form-group form-field">
-                        <label htmlFor="end_date">End Date:</label>
-                        <br />
-                        <input
-                            className="form-input"
-                            type="date"
-                            name="end_date"
-                            value={formData.end_date}
-                            onChange={handleTextChange}
-                            required
-                        />
-                    </div>
 
-            
+                
+
+
                     <div className="form-group form-field">
                         <label htmlFor="images">Trip Photos:</label>
                         <br />
@@ -190,7 +207,7 @@ function CreateTrip() {
                             multiple
                             onChange={handleImageChange}
                         />
-                        
+
                         {formData.images && <div>
                             <small>{formData.images.length}/5</small>
                         </div>}
@@ -208,11 +225,11 @@ function CreateTrip() {
                 </div>
             </div>
             <br />
-            
-            
-            
+
+
+
         </form>
-        
+
     );
 }
 

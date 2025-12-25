@@ -145,7 +145,7 @@ function SignUpForm() {
                     <label htmlFor='form-container'>Where are you from?</label>
                     <br />
                     <Autocomplete
-                        apiKey=""
+                        apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
                         className="form-input"
                         language="en"
                         placeholder=""
@@ -158,7 +158,7 @@ function SignUpForm() {
                         name="home"
                         defaultValue={formData.home}
 
-                        // When the user clicks a suggestion:
+                        
                         onPlaceSelected={(place) => handleLocationSelect(place)}
 
 
@@ -171,7 +171,7 @@ function SignUpForm() {
                 <div className="form-group form-field">
                     <label htmlFor='form-container'>A few things about you </label>
                     <br />
-                    <area
+                    <textarea
                         rows='3'
                         className="form-input"
                         type="text"
